@@ -1,0 +1,32 @@
+n = int(input())
+refreshment = input()
+coupon = input()
+circle = input()
+
+if n < 5 or n > 40:
+    print("Minimum of 5 and Maximum of 40 tickets")
+
+elif circle != 'k' and circle != 'q':
+    print("Invalid Input")
+
+else:
+    if circle == 'k':
+        price = 75
+    else:
+        price = 150
+
+    total = n * price
+    discount = 0
+
+    if n > 20:
+        discount = discount + (total * 0.10)
+
+    if coupon == 'y':
+        discount = discount + (total * 0.02)
+
+    total = total - discount
+
+    if refreshment == 'y':
+        total = total + (n * 50)
+
+    print("Ticket cost:{:.2f}".format(total))
