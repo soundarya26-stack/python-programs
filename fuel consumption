@@ -1,0 +1,17 @@
+liters = float(input())
+distance = float(input())
+
+if liters <= 0 or distance <= 0:
+    print("Invalid Input")
+else:
+    lkm = (liters / distance) * 100
+
+    miles = distance * 0.6214
+    gallons = liters * 0.2642
+
+    mpg = miles / gallons
+
+    print("Liters/100KM")
+    print("{:.2f}".format(lkm))
+    print("Miles/gallons")
+    print("{:.2f}".format(mpg))
