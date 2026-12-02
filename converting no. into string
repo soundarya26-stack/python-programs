@@ -1,0 +1,26 @@
+
+num = int(input())
+
+if num == 0:
+    word = "Zero"
+elif num == 1:
+    word = "One"
+elif num == 2:
+    word = "Two"
+elif num == 3:
+    word = "Three"
+elif num == 4:
+    word = "Four"
+elif num == 5:
+    word = "Five"
+elif num == 6:
+    word = "Six"
+elif num == 7:
+    word = "Seven"
+elif num == 8:
+    word = "Eight"
+else:
+    print("Invalid Input")
+    exit()
+
+print("Integer is", num, "and String is", word)
