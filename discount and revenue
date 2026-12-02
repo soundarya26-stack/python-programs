@@ -1,0 +1,18 @@
+price = float(input())
+quantity = int(input())
+
+revenue = price * quantity
+
+if revenue > 5000:
+    discount = revenue * 0.10
+else:
+    discount = 0
+
+net_revenue = revenue - discount
+
+if discount == 0:
+    print("The discount is Rs.0")
+else:
+    print("The discount is Rs.{:.2f}".format(discount))
+
+print("The net revenue is Rs.{:.2f}".format(net_revenue))
