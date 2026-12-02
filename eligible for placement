@@ -1,0 +1,14 @@
+
+name = input()
+arrear = int(input())
+cgpa = int(input())
+
+if arrear == 1 and cgpa > 70:
+    print("Name of the Student:" + name)
+    print(name, "is Eligible for Placement")
+elif (arrear == 1 or arrear == 2) and cgpa > 75:
+    print("Name of the Student:" + name)
+    print(name, "is Eligible for Placement")
+else:
+    print("Name of the Student:" + name)
+    print(name, "is Not Eligible for Placement")
