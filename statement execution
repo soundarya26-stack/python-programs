@@ -1,0 +1,10 @@
+num = int(input())
+f = float(input())
+ch = input()
+s1 = input()
+s2 = input()
+
+print("Integer is", num)
+print("Float is", f)
+print("Character is", ch)
+print("Strings are", s1, "and", s2)
