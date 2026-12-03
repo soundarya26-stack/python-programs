@@ -1,0 +1,5 @@
+books = int(input())
+
+total = books * 10
+
+print("The total cost is: $", total, sep="")
