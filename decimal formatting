@@ -1,0 +1,6 @@
+from decimal import Decimal, ROUND_DOWN
+
+n = Decimal(input())
+
+print(n.quantize(Decimal('0.00'), rounding=ROUND_DOWN))
+print(n.quantize(Decimal('0.00')))
