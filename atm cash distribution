@@ -1,0 +1,13 @@
+amount = int(input())
+
+notes500 = amount // 500
+amount = amount % 500
+
+notes200 = amount // 200
+amount = amount % 200
+
+notes50 = amount // 50
+
+print("500 Notes:", notes500)
+print("200 Notes:", notes200)
+print("50 Notes:", notes50)
