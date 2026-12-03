@@ -1,0 +1,12 @@
+a = int(input())
+l = int(input())
+w = int(input())
+r = int(input())
+b1 = int(input())
+s = int(input())
+b2 = int(input())
+
+print("Perimeter of Square:", 4 * a, sep="")
+print("Perimeter of Rectangle:", 2 * (l + w), sep="")
+print("Perimeter of Circle:", f"{2 * 3.141 * r:.2f}", sep="")
+print("Perimeter of Triangle:", b1 + s + b2, sep="")
