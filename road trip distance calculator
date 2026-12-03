@@ -1,0 +1,6 @@
+total_time, stop_time = map(float, input().split())
+
+driving_time = total_time - stop_time
+distance = driving_time * 60
+
+print(f"The total distance traveled is: {distance:.2f} km")
