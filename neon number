@@ -1,0 +1,17 @@
+n = int(input())
+
+if n < 1 or n > 9:
+    print("Invalid Input")
+else:
+    square = n * n
+    total = 0
+
+    while square > 0:
+        digit = square % 10
+        total += digit
+        square //= 10
+
+    if total == n:
+        print(f"{n:03d} is a Neon Number.")
+    else:
+        print(f"{n:04d} is not a Neon Number.")
