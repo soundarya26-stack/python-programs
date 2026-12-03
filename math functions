@@ -1,0 +1,12 @@
+import math
+
+a = float(input())
+b = int(input())
+c = int(input())
+d = int(input())
+
+print(int(math.floor(a)))
+print(int(math.ceil(a)))
+print(int(round(a)))
+print(int(math.sqrt(b)))
+print(int(c ** d))
