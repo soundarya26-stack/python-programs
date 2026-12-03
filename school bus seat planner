@@ -1,0 +1,7 @@
+students, capacity = map(int, input().split())
+
+buses = (students + capacity - 1) // capacity
+seats_left = (buses * capacity) - students
+
+print("Total buses needed:", buses)
+print("Seats left in last bus:", seats_left)
