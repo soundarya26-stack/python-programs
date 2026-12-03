@@ -1,0 +1,11 @@
+data = input().split()
+
+roll = int(data[0])
+cgpa = float(data[1])
+section = data[2]
+name = data[3]
+address = data[4]
+
+cgpa = int(cgpa * 10 + 0.0000001) / 10
+
+print(f"[TAG-{roll}-{section}] {name}: {address} (${cgpa:.1f})")
