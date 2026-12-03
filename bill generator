@@ -1,0 +1,12 @@
+pizzas = int(input())
+puffs = int(input())
+drinks = int(input())
+
+total = (pizzas * 100) + (puffs * 20) + (drinks * 10)
+
+print("Bill Details")
+print("No of pizzas:", pizzas, sep="")
+print("No of puffs:", puffs, sep="")
+print("No of cooldrinks:", drinks, sep="")
+print("Total price=", total, sep="")
+print("ENJOY THE SHOW!!!")
