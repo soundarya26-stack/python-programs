@@ -1,0 +1,9 @@
+import sys
+
+n, n1, n2, n3 = map(int, sys.stdin.read().split())
+
+floors = [n1, n2, n3]
+
+result = min(floors, key=lambda x: (abs(n - x), -x))
+
+print(result)
