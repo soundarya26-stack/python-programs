@@ -1,0 +1,12 @@
+n = int(input())
+
+num = 1
+
+for i in range(n):
+    if i == 0 or i == n - 1:
+        print("* " * (n - 1) + "*")
+    else:
+        print("*", end=" ")
+        print(num, num + 1, end=" ")
+        print("*")
+        num += 2
