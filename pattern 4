@@ -1,0 +1,17 @@
+n = int(input())
+
+for i in range(n):
+    spaces = n - 1 - i
+
+    if i == 0:
+        print(" " * spaces + "*")
+    else:
+        print(" " * spaces + "*" + " " * (2 * i - 1) + "*")
+
+for i in range(n - 2, -1, -1):
+    spaces = n - 1 - i
+
+    if i == 0:
+        print(" " * spaces + "*")
+    else:
+        print(" " * spaces + "*" + " " * (2 * i - 1) + "*")
