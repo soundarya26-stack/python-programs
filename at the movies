@@ -1,0 +1,13 @@
+i, j, k = map(int, input().split())
+
+count = 0
+
+for num in range(i, j + 1):
+    reverse = int(str(num)[::-1])
+
+    difference = abs(num - reverse)
+
+    if difference % k == 0:
+        count += 1
+
+print(count)
