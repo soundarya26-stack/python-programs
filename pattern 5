@@ -1,0 +1,12 @@
+n = int(input())
+
+for i in range(n):
+    spaces = min(i, n - 1 - i)
+    middle = n - 2 - (2 * spaces)
+
+    print(" " * spaces + "*", end="")
+
+    if middle >= 0:
+        print(" " * middle + "*")
+    else:
+        print()
