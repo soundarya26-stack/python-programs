@@ -1,0 +1,8 @@
+t = int(input())
+
+for _ in range(t):
+    n, m, s = map(int, input().split())
+
+    result = (s + m - 2) % n + 1
+
+    print(result)
