@@ -1,0 +1,27 @@
+import sys
+
+data = sys.stdin.read().split()
+
+parent = data[0]
+choice = data[1]
+
+scheme_amount = 5000
+
+if choice == 'Y':
+    children = ",".join(data[2:]).split(",")
+
+    total_members = len(children) + 1
+    parent_commission = len(children) * 500
+    child_commission = 250
+
+    print("TOTAL MEMBERS:" + str(total_members))
+    print("COMISSION DETAILS")
+    print(parent + ":", parent_commission, "INR")
+
+    for child in children:
+        print(child.strip() + ":", child_commission, "INR")
+
+else:
+    print("Total Members: 1")
+    print("Comission Details")
+    print(parent + ":", 250, "INR")
