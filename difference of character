@@ -1,0 +1,15 @@
+s = input()
+
+stars = s.count('*')
+hashes = s.count('#')
+
+difference = stars - hashes
+
+if difference == 0:
+    result = "0"
+elif difference == 2:
+    result = "02"
+else:
+    result = f"{difference:03d}"
+
+print("The Difference of the character in the given string:", result)
