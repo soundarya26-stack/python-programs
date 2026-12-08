@@ -1,0 +1,15 @@
+n = int(input())
+
+arr1 = input().split()
+arr2 = input().split()
+
+common = []
+
+for i in arr1:
+    if i in arr2:
+        common.append(i)
+
+if len(common) > 0:
+    print("The Common data are", *common)
+else:
+    print("Data Not Found")
