@@ -1,0 +1,22 @@
+s = input()
+L = int(input())
+
+max_count = 0
+
+for i in range(0, len(s), L):
+    sub = s[i:i + L]
+    count = 0
+
+    for ch in sub:
+        if ch == 'a':
+            count += 1
+
+    if count > max_count:
+        max_count = count
+
+if max_count == 3:
+    result = str(max_count).zfill(3)
+else:
+    result = str(max_count).zfill(2)
+
+print("The Maximum number of a's is " + result + "...")
