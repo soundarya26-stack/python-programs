@@ -1,0 +1,12 @@
+s1 = input()
+s2 = input()
+
+if len(s1) != len(s2):
+    print("Strings aren't anagrams")
+else:
+    for ch in s1:
+        if s1.count(ch) != s2.count(ch):
+            print("Strings aren't anagrams")
+            break
+    else:
+        print("Strings are anagrams")
