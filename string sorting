@@ -1,0 +1,8 @@
+s = input()
+
+sorted_string = ""
+
+for ch in sorted(s):
+    sorted_string += ch
+
+print("The sorted string is", sorted_string)
