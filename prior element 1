@@ -1,0 +1,12 @@
+n = int(input())
+arr = list(map(int, input().split()))
+
+count = 0
+maximum = float('-inf')
+
+for num in arr:
+    if num > maximum:
+        count += 1
+        maximum = num
+
+print(count)
