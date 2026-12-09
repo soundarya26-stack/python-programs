@@ -1,0 +1,17 @@
+n = int(input())
+arr = list(map(int, input().split()))
+
+square_values = []
+total = 0
+
+for num in arr:
+    if num >= 0:
+        root = int(num ** 0.5)
+
+        if root * root == num:
+            square_values.append(num)
+            total += num
+
+print("The Perfect Square Values are", *square_values)
+print("The Number of Perfect Squares are", len(square_values))
+print("The Sum of Perfect Square is", total)
