@@ -1,0 +1,19 @@
+n = int(input())
+
+arr = []
+
+for i in range(n):
+    num = int(input())
+    arr.append(num)
+
+largest = float('-inf')
+second = float('-inf')
+
+for num in arr:
+    if num > largest:
+        second = largest
+        largest = num
+    elif num > second and num != largest:
+        second = num
+
+print("The Second Largest Number is", second)
