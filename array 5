@@ -1,0 +1,12 @@
+n = int(input())
+
+arr = list(map(int, input().split()))
+
+total = 0
+
+for num in arr:
+    total += num
+
+mean = total / n
+
+print("Mean:{:.2f}".format(mean))
