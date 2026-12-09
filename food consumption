@@ -1,0 +1,23 @@
+r = int(input())
+unit = int(input())
+n = int(input())
+arr = list(map(int, input().split()))
+
+if n == 0:
+    print(-1)
+else:
+    required = r * unit
+    total = 0
+    count = 0
+
+    for food in arr:
+        total += food
+        count += 1
+
+        if total >= required:
+            break
+
+    if total < required:
+        print(0)
+    else:
+        print("Amount of food in 1st", count, "houses is sufficient for all the rats")
