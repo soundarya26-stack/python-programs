@@ -1,0 +1,22 @@
+n = int(input())
+arr = list(map(int, input().split()))
+
+if n < 0 or len(arr) != n:
+    print("Invalid Input")
+
+elif any(age < 0 for age in arr):
+    print("Invalid Input")
+
+else:
+    youngest = arr[0]
+    oldest = arr[0]
+
+    for age in arr:
+        if age < youngest:
+            youngest = age
+
+        if age > oldest:
+            oldest = age
+
+    print("Youngest=" + str(youngest))
+    print("Oldest=" + str(oldest))
