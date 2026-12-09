@@ -1,0 +1,9 @@
+n = int(input())
+m = int(input())
+arr = list(map(int, input().split()))
+
+total = sum(arr)
+
+buses = (total + m - 1) // m
+
+print(buses)
