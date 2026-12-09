@@ -1,0 +1,7 @@
+s = input()
+goal = input()
+
+if len(s) == len(goal) and goal in (s + s):
+    print("true")
+else:
+    print("false")
