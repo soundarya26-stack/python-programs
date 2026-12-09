@@ -1,0 +1,15 @@
+n = int(input())
+arr = list(map(int, input().split()))
+d = int(input())
+
+divisible = []
+total = 0
+
+for num in arr:
+    if num % d == 0:
+        divisible.append(num)
+        total += num
+
+print("The elements that are divisible by", d, "is", *divisible)
+print("The Count of the value that is divisible by", d, "is", len(divisible))
+print("The Sum of value that is divisible by", d, "is", total)
