@@ -1,0 +1,14 @@
+n = int(input())
+arr = list(map(int, input().split()))
+
+maximum = -1
+
+for num in arr:
+    if num >= 10 and num <= 99:
+        if num > maximum:
+            maximum = num
+
+if maximum == -1:
+    print("Roses are not Found")
+else:
+    print("The rose he chose from the box is", maximum)
