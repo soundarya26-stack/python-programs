@@ -1,0 +1,23 @@
+vn = int(input())
+
+arr = []
+
+for i in range(n):
+    arr.append(int(input()))
+
+stack = []
+span = [0] * n
+
+for i in range(n):
+    while stack and arr[stack[-1]] <= arr[i]:
+        stack.pop()
+
+    if not stack:
+        span[i] = i + 1
+    else:
+        span[i] = i - stack[-1]
+
+    stack.append(i)
+
+for value in span:
+    print(value)
