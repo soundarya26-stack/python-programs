@@ -1,0 +1,20 @@
+r = int(input())
+
+matrix = []
+for i in range(r):
+    row = list(map(int, input().split()))
+    matrix.append(row)
+
+zero = 0
+total = 0
+
+for row in matrix:
+    for num in row:
+        total += 1
+        if num == 0:
+            zero += 1
+
+if zero > total // 2:
+    print("Matrix is a Sparse Matrix")
+else:
+    print("Matrix is not a Sparse Matrix")
