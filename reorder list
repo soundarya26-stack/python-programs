@@ -1,0 +1,18 @@
+n = int(input())
+arr = list(map(int, input().split()))
+
+result = []
+
+left = 0
+right = n - 1
+
+while left <= right:
+    result.append(arr[left])
+    left += 1
+
+    if left <= right:
+        result.append(arr[right])
+        right -= 1
+
+print("Reorder List is:")
+print(result)
