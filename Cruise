@@ -1,0 +1,15 @@
+t = int(input())
+
+entry = list(map(int, input().split()))
+exit = list(map(int, input().split()))
+
+guests = 0
+maximum = 0
+
+for i in range(t):
+    guests = guests + entry[i] - exit[i]
+
+    if guests > maximum:
+        maximum = guests
+
+print("Maximum number of guests within", t, "hours is", maximum)
