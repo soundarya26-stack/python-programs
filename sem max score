@@ -1,0 +1,36 @@
+n = int(input())
+
+print("Enter no of semester:")
+print(n)
+
+subjects = []
+
+for i in range(n):
+    s = int(input())
+    subjects.append(s)
+    print("Enter no of subjects in", i + 1, "semester:")
+    print(s)
+
+marks_list = []
+valid = True
+
+for i in range(n):
+    marks = []
+
+    print("Marks obtained in semester", str(i + 1) + ":")
+
+    for j in range(subjects[i]):
+        mark = int(input())
+        marks.append(mark)
+        print(mark)
+
+        if mark < 0 or mark > 100:
+            valid = False
+
+    marks_list.append(marks)
+
+if valid:
+    for i in range(n):
+        print("Maximum mark in", i + 1, "semester:" + str(max(marks_list[i])))
+else:
+    print("You have entered invalid mark.")
