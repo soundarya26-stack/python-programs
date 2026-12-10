@@ -1,0 +1,10 @@
+n = int(input())
+arr = list(map(int, input().split()))
+
+unique = list(set(arr))
+unique.sort(reverse=True)
+
+if len(unique) >= 3:
+    print(unique[2])
+else:
+    print(-1)
