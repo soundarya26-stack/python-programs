@@ -1,0 +1,19 @@
+n = int(input())
+
+arr = []
+
+while len(arr) < n:
+    arr.extend(input().split())
+
+for i in range(n):
+    count = 0
+
+    for j in range(n):
+        if arr[i] == arr[j]:
+            count += 1
+
+    if count % 2 != 0:
+        print(arr[i])
+        break
+else:
+    print("All are even")
