@@ -1,0 +1,10 @@
+jewels = input()
+stones = input()
+
+count = 0
+
+for ch in stones:
+    if ch in jewels:
+        count += 1
+
+print(count)
